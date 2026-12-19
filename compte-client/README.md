@@ -53,7 +53,8 @@ pour /banque ou une URL d'API autorisée par CORS.
 
 ## 4. Fonctionnement
 
-- `CompteList.js` : GET lors du montage et après chaque enregistrement.
+- `CompteList<img width="661" height="377" alt="image" src="https://github.com/user-attachments/assets/9b3a906a-8d83-4dbc-b642-9fb8be9df902" />
+.js` : GET lors du montage et après chaque enregistrement.
 - `CompteForm.js` : POST pour ajouter, PUT pour modifier un compte sélectionné.
 - `App.js` : coordonne l'état de sélection et le rafraîchissement de la liste.
 - Axios envoie le solde sous forme de nombre et accepte du JSON.
@@ -72,3 +73,7 @@ pour /banque ou une URL d'API autorisée par CORS.
 Le projet contient le frontend uniquement ; le backend est le projet
 MS Banque du TP précédent. Ce TP pédagogique conserve Create React App
 pour respecter l'énoncé.
+<img width="651" height="402" alt="image" src="https://github.com/user-attachments/assets/eb875308-25ff-44ab-a978-7862d72fe862" />
+![Uploading image.png…]()
+
+
