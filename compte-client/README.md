@@ -74,6 +74,7 @@ Le projet contient le frontend uniquement ; le backend est le projet
 MS Banque du TP précédent. Ce TP pédagogique conserve Create React App
 pour respecter l'énoncé.
 <img width="651" height="402" alt="image" src="https://github.com/user-attachments/assets/eb875308-25ff-44ab-a978-7862d72fe862" />
-![Uploading image.png…]()
+<img width="651" height="402" alt="image" src="https://github.com/user-attachments/assets/0b177022-245f-4510-90ce-a80581cc657f" />
+
 
 
