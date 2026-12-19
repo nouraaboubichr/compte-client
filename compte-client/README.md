@@ -73,7 +73,8 @@ pour /banque ou une URL d'API autorisée par CORS.
 Le projet contient le frontend uniquement ; le backend est le projet
 MS Banque du TP précédent. Ce TP pédagogique conserve Create React App
 pour respecter l'énoncé.
-<img width="651" height="402" alt="image" src="https://github.com/user-attachments/assets/eb875308-25ff-44ab-a978-7862d72fe862" />
+<img width="661" height="377" alt="image" src="https://github.com/user-attachments/assets/a6162b05-9626-48d0-91b3-28b8310db2d0" />
+
 <img width="651" height="402" alt="image" src="https://github.com/user-attachments/assets/0b177022-245f-4510-90ce-a80581cc657f" />
 
 
